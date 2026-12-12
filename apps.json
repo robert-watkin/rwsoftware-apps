@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "developerName": "RWSoftware",
   "developerUrl": "https://play.google.com/store/apps/developer?id=RWSoftware",
   "apps": [
@@ -10,6 +10,13 @@
       "tagline": "Block YouTube Shorts and Instagram Reels",
       "category": "Productivity",
       "playUrl": "https://play.google.com/store/apps/details?id=com.rwsoftware.blockshorts"
+    },
+    {
+      "id": "com.phonefocus.app",
+      "name": "Phone Focus",
+      "tagline": "Block distracting apps during timed focus sessions",
+      "category": "Productivity",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.phonefocus.app"
     }
   ]
 }
